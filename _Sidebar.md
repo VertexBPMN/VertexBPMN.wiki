@@ -10,6 +10,7 @@
 - [Docker und Kubernetes](Docker-Kubernetes)
 - [Konfiguration](Konfiguration)
 - [Authentifizierung](Authentifizierung)
+- [Integrationen](Integrationen)
 - [Tipps und Tricks](Tipps-und-Tricks)
 - [Troubleshooting](Troubleshooting)
 - [Architektur](Architektur)
