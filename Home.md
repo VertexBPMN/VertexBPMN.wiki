@@ -6,8 +6,13 @@ VertexBPMN ist eine .NET-Engine für BPMN 2.0, CMMN 1.1 und DMN 1.4.
 
 - [Getting Started](Getting-Started) - API lokal starten und ersten Prozess deployen
 - [BPMN ausführen](BPMN-ausführen) - Instanzen, Variablen und User-Tasks
+- [CMMN Tutorial](CMMN-Tutorial) - Case Management und Case File Items
+- [DMN Tutorial](DMN-Tutorial) - Entscheidungstabellen deployen und auswerten
 - [REST API](REST-API) - wichtige Endpunkte und curl-Beispiele
 - [.NET SDK](SDK-Dotnet) - NuGet-Paket `VertexBPMN.Sdk`
+- [Docker und Kubernetes](Docker-Kubernetes) - Container und Clusterbetrieb
+- [Konfiguration](Konfiguration) - Module, Datenbanken und Umgebungsvariablen
+- [Authentifizierung](Authentifizierung) - JWT, API-Keys und Rollen
 - [Tipps und Tricks](Tipps-und-Tricks)
 - [Troubleshooting](Troubleshooting)
 
