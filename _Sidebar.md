@@ -11,6 +11,8 @@
 - [Konfiguration](Konfiguration)
 - [Authentifizierung](Authentifizierung)
 - [Integrationen](Integrationen)
+- [Architektur](Architektur)
+- [Produktionsbetrieb](Produktionsbetrieb)
 - [Tipps und Tricks](Tipps-und-Tricks)
 - [Troubleshooting](Troubleshooting)
 - [Architektur](Architektur)
