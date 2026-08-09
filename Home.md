@@ -13,6 +13,8 @@ VertexBPMN ist eine .NET-Engine für BPMN 2.0, CMMN 1.1 und DMN 1.4.
 - [Docker und Kubernetes](Docker-Kubernetes) - Container und Clusterbetrieb
 - [Konfiguration](Konfiguration) - Module, Datenbanken und Umgebungsvariablen
 - [Authentifizierung](Authentifizierung) - JWT, API-Keys und Rollen
+- [Architektur](Architektur) - Komponenten und Verantwortlichkeiten
+- [Produktionsbetrieb](Produktionsbetrieb) - Datenbanken, Telemetrie und Releases
 - [Tipps und Tricks](Tipps-und-Tricks)
 - [Troubleshooting](Troubleshooting)
 
