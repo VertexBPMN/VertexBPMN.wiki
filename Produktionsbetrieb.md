@@ -16,6 +16,14 @@ Verwende beispielsweise `1.2.3` oder den vollständigen Git-Commit als Image-Tag
 
 Verwende getrennte Liveness- und Readiness-Prüfungen. Liveness soll nur erkennen, ob der Prozess feststeckt. Readiness soll zusätzlich prüfen, ob die API ihre erforderlichen Abhängigkeiten erreichen kann.
 
+| Probe | Endpoint |
+| --- | --- |
+| Liveness | `/api/health/live` |
+| Readiness | `/api/ready` |
+| Kombinierter Zustand | `/api/health` |
+
+Die kurzen Aspire-Endpunkte `/health` und `/alive` aus `ServiceDefaults` werden absichtlich nur im Development-Environment gemappt. Produktions-Probes müssen die `/api/...`-Endpunkte verwenden.
+
 Vor dem Traffic-Umschalten:
 
 ```powershell
@@ -34,7 +42,9 @@ Rollback und Migrationen müssen zusammen geplant werden; nicht jede Datenbankmi
 
 ## Observability
 
-Aktiviere strukturierte Logs und korreliere Requests, Jobs und Prozessinstanzen über Trace- und Correlation-IDs. OpenTelemetry kann Traces und Metriken an einen Collector liefern. Prometheus-kompatible Metriken sollten mindestens Fehler, Latenz, aktive Prozessinstanzen, Queue-Zustand und Jobfehler abdecken.
+Aktiviere strukturierte Logs und korreliere Requests, Jobs und Prozessinstanzen über Trace- und Correlation-IDs. `VertexBPMN.ServiceDefaults` instrumentiert ASP.NET Core, ausgehende HTTP-Aufrufe und .NET-Runtime-Metriken. Setze `OTEL_EXPORTER_OTLP_ENDPOINT`, um Logs, Traces und Metriken an einen OTLP Collector zu senden. Prometheus-kompatible Metriken sollten mindestens Fehler, Latenz, aktive Prozessinstanzen, Queue-Zustand und Jobfehler abdecken.
+
+Der Aspire AppHost ist eine Entwicklungs- und Orchestrierungsoberfläche, aber kein Ersatz für produktive Deployment-Manifeste, Secret Management, Netzwerkregeln, Hochverfügbarkeit und Backup-Konzepte.
 
 Überwache außerdem:
 

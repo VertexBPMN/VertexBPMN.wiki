@@ -62,3 +62,24 @@ Tokens niemals in `appsettings.json`, BPMN-XML oder Git committen.
 ## Environments
 
 Verwende `ASPNETCORE_ENVIRONMENT=Development`, `Stage` oder `Production`. Produktionswerte sollten nicht aus `appsettings.Development.json` übernommen werden.
+
+## Aspire AppHost
+
+Der AppHost wählt die API-Hostingart über `VertexBPMN:ApiHostingMode`. Das Environment `Containers` setzt diesen Wert in der AppHost-Konfiguration auf `Container`; alle anderen Profile verwenden die Projektressource.
+
+```powershell
+dotnet run --project src/VertexBPMN.AppHost --no-launch-profile -e DOTNET_ENVIRONMENT=Development
+dotnet run --project src/VertexBPMN.AppHost --no-launch-profile -e DOTNET_ENVIRONMENT=Containers
+```
+
+Im Projektprofil werden Connection Strings und RabbitMQ-Zugangsdaten über Aspire-Referenzen injiziert. Diese generierten Werte dürfen nicht durch hartkodierte Secrets ersetzt werden.
+
+## OpenTelemetry Export
+
+`VertexBPMN.ServiceDefaults` erkennt zuerst die OpenTelemetry-Standardvariable:
+
+```powershell
+$env:OTEL_EXPORTER_OTLP_ENDPOINT = "http://localhost:4317"
+```
+
+Für bestehende Installationen wird außerdem `Telemetry__Otlp__Endpoint` unterstützt. Die Standardvariable hat Vorrang, wenn beide gesetzt sind.

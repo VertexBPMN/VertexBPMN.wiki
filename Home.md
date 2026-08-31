@@ -11,6 +11,7 @@ VertexBPMN ist eine .NET-Engine für BPMN 2.0, CMMN 1.1 und DMN 1.4.
 - [REST API](REST-API) - wichtige Endpunkte und curl-Beispiele
 - [.NET SDK](SDK-Dotnet) - NuGet-Paket `VertexBPMN.Sdk`
 - [Docker und Kubernetes](Docker-Kubernetes) - Container und Clusterbetrieb
+- [Aspire AppHost](Aspire-AppHost) - API, Studio, PostgreSQL und RabbitMQ lokal orchestrieren
 - [Konfiguration](Konfiguration) - Module, Datenbanken und Umgebungsvariablen
 - [Authentifizierung](Authentifizierung) - JWT, API-Keys und Rollen
 - [Architektur](Architektur) - Komponenten und Verantwortlichkeiten
@@ -26,5 +27,6 @@ VertexBPMN ist eine .NET-Engine für BPMN 2.0, CMMN 1.1 und DMN 1.4.
 | Remote-Engine aus .NET nutzen | `VertexBPMN.Sdk` |
 | JavaScript, Python oder Java verwenden | REST/OpenAPI |
 | Modelle grafisch bearbeiten | VertexBPMN Studio und bpmn.io |
+| Gesamtsystem lokal starten und beobachten | `VertexBPMN.AppHost` und Aspire Dashboard |
 
 Die Beispiele beziehen sich auf die aktuelle API im Repository. OpenAPI und SDK sollten aus demselben Release stammen.

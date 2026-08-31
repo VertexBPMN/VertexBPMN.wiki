@@ -10,6 +10,8 @@ VertexBPMN ist als ASP.NET-Core-Anwendung mit getrennten Verantwortlichkeiten or
 - SDK: typisierter .NET-Client für die API
 - Integrationen: Kafka, RabbitMQ, OpenTelemetry, Plugins und externe Provider
 - UI: Studio- und Browseroberflächen für Modellierung und Monitoring
+- AppHost: lokale Aspire-Orchestrierung von API, Studio, PostgreSQL und RabbitMQ
+- ServiceDefaults: gemeinsame Health-, OpenTelemetry-, Service-Discovery- und HTTP-Resilience-Konfiguration
 
 Die API sollte fachliche Abläufe an Services delegieren. Datenbankzugriffe gehören in die Persistence-Schicht und nicht in Controller.
 
@@ -22,6 +24,10 @@ Client
   -> Core Engine
   -> Persistence / Messaging / externe Integration
 ```
+
+Im Aspire-Projektprofil injiziert der AppHost Datenbank- und Brokerreferenzen in die API und wartet auf deren Verfügbarkeit. Das Studio erhält die API-Adresse als Resource-Referenz und startet erst nach erfolgreicher API-Readiness. Das Containerprofil ersetzt nur die API-Ressource durch das aus dem Root-Dockerfile gebaute Image und verwendet persistente SQLite-Volumes.
+
+`VertexBPMN.ServiceDefaults` wird von API und Studio verwendet. Dadurch sind Instrumentierung, Service Discovery, Standardresilienz für ausgehende HTTP-Aufrufe und Entwicklungs-Health-Endpunkte konsistent konfiguriert.
 
 ## Datenhaltung
 
