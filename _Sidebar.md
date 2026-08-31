@@ -7,6 +7,7 @@
 - [DMN Tutorial](DMN-Tutorial)
 - [REST API](REST-API)
 - [.NET SDK](SDK-Dotnet)
+- [CLI](CLI)
 - [Docker und Kubernetes](Docker-Kubernetes)
 - [Aspire AppHost](Aspire-AppHost)
 - [Konfiguration](Konfiguration)

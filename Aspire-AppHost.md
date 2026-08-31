@@ -2,6 +2,8 @@
 
 Der `VertexBPMN.AppHost` orchestriert API, Studio und die lokalen Infrastrukturabhängigkeiten. Er startet Ressourcen in der richtigen Reihenfolge, wartet auf Readiness und bündelt Logs, Traces und Metriken im Aspire Dashboard.
 
+Für reine Terminal-Steuerung, einzelne Validierungs-/Deployment-Befehle und den direkten Start von API und Studio steht alternativ die [VertexBPMN CLI](CLI) bereit. Der AppHost ergänzt diesen Workflow um PostgreSQL, RabbitMQ, Ressourcereferenzen und das Aspire Dashboard.
+
 ## Voraussetzungen
 
 - .NET SDK 10

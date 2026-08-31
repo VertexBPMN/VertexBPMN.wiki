@@ -39,6 +39,8 @@ API und Studio können gemeinsam gestartet werden:
 dotnet run --project src/VertexBPMN.Cli -- dashboard
 ```
 
+Die CLI bietet darüber hinaus interaktive und skriptbare Befehle für Validierung, Deployment, Ausführung, Konfiguration und Workflow-Trigger. Die vollständige Referenz steht unter [VertexBPMN CLI](CLI).
+
 Der CLI-Workflow verwendet standardmäßig:
 
 | Dienst | Adresse |
