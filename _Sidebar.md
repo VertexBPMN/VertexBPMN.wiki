@@ -12,6 +12,7 @@
 - [Aspire AppHost](Aspire-AppHost)
 - [Konfiguration](Konfiguration)
 - [Authentifizierung](Authentifizierung)
+- [KI-Integration](KI-Integration)
 - [Integrationen](Integrationen)
 - [Tipps und Tricks](Tipps-und-Tricks)
 - [Troubleshooting](Troubleshooting)

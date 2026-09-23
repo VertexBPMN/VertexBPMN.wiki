@@ -94,6 +94,8 @@ await connection.start();
 
 MCP und Plugins sind Integrationsflächen für Automatisierung und erweiterbare Komponenten. Aktiviere sie nur, wenn die benötigte Vertrauensgrenze, Authentifizierung und Netzwerkisolierung vorhanden sind. Plugin-Dateien und MCP-Zugriffe sollten wie Produktionscode versioniert, geprüft und überwacht werden.
 
+Für die konkreten KI-Funktionen und ihre Grenzen siehe [KI-Integration](KI-Integration).
+
 ## Runtime-Messaging: Azure Service Bus, RabbitMQ und Kafka
 
 Runtime-Ereignisse werden zuerst dauerhaft in der Datenbank-Outbox abgelegt und anschließend durch den konfigurierten Transport veröffentlicht. Der Service-Bus-Transport ist damit kein direkter Ersatz für die persistente Dispatcher-/Outbox-Grenze. Für die Nachrichtenverarbeitung gelten mindestens-einmal-Zustellung und idempotente Inbox-Verarbeitung; Broker-Duplikaterkennung allein garantiert keine genau-einmaligen Geschäftseffekte.
