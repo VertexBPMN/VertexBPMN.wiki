@@ -17,6 +17,7 @@ VertexBPMN ist eine .NET-Engine für BPMN 2.0, CMMN 1.1 und DMN 1.4.
 - [Authentifizierung](Authentifizierung) - JWT, API-Keys und Rollen
 - [Architektur](Architektur) - Komponenten und Verantwortlichkeiten
 - [Produktionsbetrieb](Produktionsbetrieb) - Datenbanken, Telemetrie und Releases
+- [Azure-Deployment](Azure-Deployment) - optionales Azure-Profil, Infrastruktur und Abnahmestatus
 - [Tipps und Tricks](Tipps-und-Tricks)
 - [Troubleshooting](Troubleshooting)
 
@@ -30,5 +31,7 @@ VertexBPMN ist eine .NET-Engine für BPMN 2.0, CMMN 1.1 und DMN 1.4.
 | Modelle grafisch bearbeiten | VertexBPMN Studio und bpmn.io |
 | Gesamtsystem lokal starten und beobachten | `VertexBPMN.AppHost` und Aspire Dashboard |
 | Engine im Terminal steuern oder skripten | `VertexBPMN.Cli` |
+
+Azure ist ein optionales Deployment-Profil, keine Voraussetzung für die lokale Nutzung. Die früheren Azure-Stage-Ressourcen sind gelöscht; derzeit läuft keine VertexBPMN-Umgebung in Azure. Siehe [Azure-Deployment](Azure-Deployment) für Implementierungsumfang und noch offene reale Betriebsabnahmen.
 
 Die Beispiele beziehen sich auf die aktuelle API im Repository. OpenAPI und SDK sollten aus demselben Release stammen.

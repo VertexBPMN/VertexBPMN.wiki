@@ -84,3 +84,11 @@ Das aktuelle `k8s-deployment.yaml` enthält ein PostgreSQL-Passwort im Klartext 
 4. Letzten erfolgreichen Image-Tag feststellen.
 5. Bei Bedarf Rollback ausführen.
 6. Nach der Stabilisierung Prozessinstanzen, Jobs und Auditdaten auf Konsistenz prüfen.
+
+## Azure-Betrieb (optionales Profil)
+
+Das Hauptrepository enthält Bicep-Vorlagen unter `infra/` für Container Apps, ACR, PostgreSQL, Service Bus, Key Vault, Storage, Identitäten/Netzwerk und Observability. Das GitHub-Actions-Workflow-Gerüst `.github/workflows/azure-release.yml` verwendet OIDC und unveränderliche Commit-SHA-Image-Tags; es ist manuell auszulösen und ersetzt keine konfigurierte Azure-Umgebung.
+
+Vor einer Produktionsfreigabe sind die konkreten Environment-/OIDC-/RBAC-Werte, Secret-Referenzen, Datenbankmigration, private Erreichbarkeit und Rollback-Prozedur umgebungsspezifisch zu prüfen. Der Workflow enthält noch keinen ausgeführten VNet-Readiness-/Studio-/Service-Bus-Smoke-Nachweis. Die notwendigen Schritte sind im Hauptrepository in `docs/runbooks/azure-release.md`, `docs/runbooks/azure-config-matrix.md` und `docs/runbooks/production-deployment.md` dokumentiert.
+
+**Aktueller Betriebsstatus:** Die frühere Azure-Stage-Umgebung wurde gelöscht. Es gibt derzeit kein laufendes VertexBPMN-Hosting in Azure; daher sind Live-Readiness, OIDC-Release, Rollback, Wiederherstellung sowie Service-Bus-Ende-zu-Ende-Verhalten nicht aktuell abgenommen. Azure-Code und Bicep-Vorlagen belegen Implementierung, nicht den erfolgreichen Betrieb. Lokale und selbst gehostete Profile bleiben unabhängig davon verfügbar.

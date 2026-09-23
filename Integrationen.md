@@ -93,3 +93,11 @@ await connection.start();
 ## MCP und Plugins
 
 MCP und Plugins sind Integrationsflächen für Automatisierung und erweiterbare Komponenten. Aktiviere sie nur, wenn die benötigte Vertrauensgrenze, Authentifizierung und Netzwerkisolierung vorhanden sind. Plugin-Dateien und MCP-Zugriffe sollten wie Produktionscode versioniert, geprüft und überwacht werden.
+
+## Runtime-Messaging: Azure Service Bus, RabbitMQ und Kafka
+
+Runtime-Ereignisse werden zuerst dauerhaft in der Datenbank-Outbox abgelegt und anschließend durch den konfigurierten Transport veröffentlicht. Der Service-Bus-Transport ist damit kein direkter Ersatz für die persistente Dispatcher-/Outbox-Grenze. Für die Nachrichtenverarbeitung gelten mindestens-einmal-Zustellung und idempotente Inbox-Verarbeitung; Broker-Duplikaterkennung allein garantiert keine genau-einmaligen Geschäftseffekte.
+
+Azure Service Bus ist ein optionaler Transport neben RabbitMQ und Kafka. Seine Inbox-/Outbox-Verarbeitung nutzt Managed Identity, sofern die Azure-Umgebung entsprechend berechtigt und konfiguriert ist. Die Azure-Integration ist für Runtime-Nachrichten zwischen Engine-Komponenten vorgesehen. Externe Service Tasks und `VertexBPMN.AgentWorker` verwenden weiterhin HTTP, nicht den Service Bus.
+
+Die lokale und selbst gehostete Konfiguration bleibt unverändert nutzbar. Azure Service Bus setzt eine separat bereitgestellte Azure-Umgebung voraus; im Moment ist keine VertexBPMN-Azure-Stage aktiv und der reale Broker-Ende-zu-Ende-Test muss in einer isolierten Azure-Umgebung erfolgen. Details zu Opt-in-Tests stehen im Hauptrepository unter `docs/runbooks/azure-service-bus-integration-tests.md`.

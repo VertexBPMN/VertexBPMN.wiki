@@ -35,6 +35,16 @@ SQLite eignet sich für lokale Entwicklung und kleine Einzelinstanzen. PostgreSQ
 
 Migrationen sind Teil des Releases. Führe sie kontrolliert aus und prüfe vorab die Auswirkungen auf bestehende Prozessinstanzen.
 
+## Azure- und Self-Hosting-Profile
+
+Azure ist ein optionales Betriebsprofil; es ersetzt die lokalen und selbst gehosteten Varianten nicht. Die Bicep-Vorlagen unter `infra/` beschreiben Azure Container Apps, Container Registry, PostgreSQL, Azure Service Bus, Key Vault, Storage, Netzwerk/Identitäten und Observability. Die Ressourcen werden nicht automatisch beim lokalen Start angelegt.
+
+Die Runtime-Outbox bleibt die dauerhafte Zustellgrenze: `PersistentMessageDispatcher` schreibt zuerst in die Datenbank, danach liefert `IRuntimeOutboxTransport` an RabbitMQ, Kafka oder Azure Service Bus aus. Die Inbox verarbeitet mindestens-einmal zugestellte Nachrichten idempotent. Azure Service Bus ist für Runtime-Outbox/Inbox vorgesehen; `VertexBPMN.AgentWorker` und Remote-Service-Tasks bleiben HTTP-basiert.
+
+Für replizierte Azure-Instanzen stehen PostgreSQL-Provider für Dependency Registry und OIDC-Sitzungen bereit. ASP.NET Data Protection kann einen Key Ring in Azure Blob Storage mit einem Azure Key Vault-Schlüssel absichern; Secret-Referenzen können aus Key Vault aufgelöst werden. Lokal bleiben SQLite, PostgreSQL, RabbitMQ sowie Aspire mit Docker/Podman oder WSLC nutzbar.
+
+Der Azure-Infrastrukturcode ist keine Aussage über ein aktives Hosting: Die bisherige Stage-Umgebung ist gelöscht. Ein realer Azure-Release-, Wiederherstellungs- und Service-Bus-Abnahmelauf steht damit noch aus.
+
 ## Skalierung
 
 Mehrere API-Instanzen benötigen:
