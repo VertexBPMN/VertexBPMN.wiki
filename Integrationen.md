@@ -103,3 +103,7 @@ Runtime-Ereignisse werden zuerst dauerhaft in der Datenbank-Outbox abgelegt und 
 Azure Service Bus ist ein optionaler Transport neben RabbitMQ und Kafka. Seine Inbox-/Outbox-Verarbeitung nutzt Managed Identity, sofern die Azure-Umgebung entsprechend berechtigt und konfiguriert ist. Die Azure-Integration ist für Runtime-Nachrichten zwischen Engine-Komponenten vorgesehen. Externe Service Tasks und `VertexBPMN.AgentWorker` verwenden weiterhin HTTP, nicht den Service Bus.
 
 Die lokale und selbst gehostete Konfiguration bleibt unverändert nutzbar. Azure Service Bus setzt eine separat bereitgestellte Azure-Umgebung voraus; im Moment ist keine VertexBPMN-Azure-Stage aktiv und der reale Broker-Ende-zu-Ende-Test muss in einer isolierten Azure-Umgebung erfolgen. Details zu Opt-in-Tests stehen im Hauptrepository unter `docs/runbooks/azure-service-bus-integration-tests.md`.
+
+## Git und Plug-ins
+
+Das [Git-Plugin](Git-Plugin) ergänzt den BPMN-Editor um Repositoryzugriff, Vergleich, Historie, Commit, Push und GitHub-Pull-Requests. Einrichtung, Berechtigungen und Abnahmegrenzen stehen auf der Detailseite. Der [Plug-in-Katalog](Plug-ins) bildet den Einstieg für weitere Erweiterungen.

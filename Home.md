@@ -15,6 +15,8 @@ VertexBPMN ist eine .NET-Engine für BPMN 2.0, CMMN 1.1 und DMN 1.4.
 - [Aspire AppHost](Aspire-AppHost) - API, Studio, PostgreSQL und RabbitMQ lokal orchestrieren
 - [Konfiguration](Konfiguration) - Module, Datenbanken und Umgebungsvariablen
 - [Authentifizierung](Authentifizierung) - JWT, API-Keys und Rollen
+- [Plug-ins](Plug-ins) - Erweiterungskatalog mit Einrichtung und Abnahmestatus
+- [Git-Plugin](Git-Plugin) - BPMN-Modelle versionieren, pushen und GitHub-Pull-Requests erstellen
 - [KI-Integration](KI-Integration) - AI-Service-Tasks, MCP-Agenten und lokaler Ollama-Worker
 - [Architektur](Architektur) - Komponenten und Verantwortlichkeiten
 - [Produktionsbetrieb](Produktionsbetrieb) - Datenbanken, Telemetrie und Releases

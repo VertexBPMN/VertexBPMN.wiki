@@ -83,3 +83,7 @@ $env:OTEL_EXPORTER_OTLP_ENDPOINT = "http://localhost:4317"
 ```
 
 Für bestehende Installationen wird außerdem `Telemetry__Otlp__Endpoint` unterstützt. Die Standardvariable hat Vorrang, wenn beide gesetzt sind.
+
+## Git-Plugin
+
+Die integrierte Git-Erweiterung wird separat über `SourceControl` konfiguriert und ist standardmäßig deaktiviert. Sie benötigt Git auf dem API-Host, einen geschützten Workspace, explizite Hostfreigaben und passende Keycloak-/GitHub-App-Credentials. Der allgemeine Plugin-Schalter ersetzt diese Einrichtung nicht. Alle Schlüssel und das Ausblenden über `SourceControl:Enabled=false` sind unter [Git-Plugin](Git-Plugin) beschrieben.

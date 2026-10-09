@@ -12,6 +12,8 @@
 - [Aspire AppHost](Aspire-AppHost)
 - [Konfiguration](Konfiguration)
 - [Authentifizierung](Authentifizierung)
+- [Plug-ins](Plug-ins)
+- [Git-Plugin](Git-Plugin)
 - [KI-Integration](KI-Integration)
 - [Integrationen](Integrationen)
 - [Tipps und Tricks](Tipps-und-Tricks)
