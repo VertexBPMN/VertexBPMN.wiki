@@ -6,6 +6,18 @@ Es handelt sich um eine integrierte optionale Erweiterung, nicht um eine separat
 
 Stand: 9. Oktober 2026, anhand des aktuellen Quellcodes und der dokumentierten Abnahmen. Der Studio-Arbeitsablauf ist derzeit auf **BPMN-Dateien** ausgerichtet. Gemeinsame Verträge enthalten auch DMN, CMMN und Forms; daraus folgt keine gleichwertige Git-Bedienung in deren Editoren.
 
+### Generische Git-Server: Entwicklungsstand vom 12. Oktober 2026
+
+Im lokalen Entwicklungsbranch `codex/git-generic-servers` ist ein zusätzlicher profilgebundener HTTPS-Pfad angeschlossen: Branchauflösung, Dateiliste, BPMN-Dateien, Historie, Diff, Entwürfe, Commit und konfliktgeschützter Push. Ein eigener Git-Server benötigt dabei keine GitHub App und keine Hosting-API. Anonymes HTTPS ist ausschließlich zum Lesen vorgesehen; Basic-/PAT-Zugriff verwendet ein geschütztes Credential vom Typ `GitHttpBasic` mit `username` und `password`.
+
+Administratoren verwalten tenantgebundene Verbindungsprofile mit Revision, Credential-Referenz, Netzwerkpolicy und CA-Trustprofil. Profile lassen sich über die API unter `/api/source-control/connection-profiles` verwalten und einer Repositorybindung mit Revisionsprüfung zuordnen. Studio berücksichtigt die Fähigkeiten und aktuellen Grants der gewählten Bindung. Ohne qualifizierten Hostingadapter ist keine Pull-Request-Aktion verfügbar.
+
+Dieser Entwicklungsstand ist noch keine veröffentlichte Supportfreigabe. Azure DevOps Services/Server, GitLab, Gitea, Forgejo und GitHub Enterprise sind noch nicht als Anbieter qualifiziert. SSH und ihre Hostingadapter bleiben offen; die Entra-Anwendungsidentität benötigt noch eine echte Azure-Abnahme. Die bestehenden GitHub-App-Funktionen werden getrennt weitergeführt. Der [Umsetzungsplan](https://github.com/VertexBPMN/VertexBPMN/blob/master/docs/reviews/2026-10-09_Git-Generische-Server-Unterstuetzung_Implementierungsplan.md) enthält die verbleibenden Abnahmen.
+
+Weitere lokale Umsetzung am 12. Oktober: Profilgebundenes `HttpBearer` verwendet jetzt ein geschütztes Credential vom Typ `GitHttpBearer` mit `token` und tatsächlicher Ablaufzeit `expiresAt`. Rollen, Profil und Credentialrotation werden während der Auflösung erneut geprüft; abgelaufene Credentials geben kein Token frei. Der native Bearer-Kanal wurde unter Windows geprüft. Zusätzlich ist eine explizite Entra-Anwendungsidentität für Azure DevOps Services auf dev.azure.com angeschlossen: geschütztes Credential GitAzureDevOpsEntra mit tenantId, clientId und clientSecret, feste Azure-DevOps-Audience, aktuelle Rechteprüfung und keine implizite Hostidentität. Dies ist noch keine Azure-Anbieterfreigabe; Linux, gemeinsame API-/Studio-Abnahme und die Anbieteradapter bleiben offen.
+
+Die Weiterarbeit ist im [DeepSeek-Übergabedokument](https://github.com/VertexBPMN/VertexBPMN/blob/codex/git-generic-servers/docs/reviews/2026-10-12_Git-Generische-Server_DeepSeek-Uebergabe.md) vorbereitet. Der Übergabestand ergänzt profilgebundene GitHub-Hostingaufträge mit geschützter Provider-/API-/Repositoryidentität und Abgleich nach unbekanntem Create-Ergebnis. Zusätzliche Credential-/HTTP-/Audit- und echte Produktabnahmen bleiben offen.
+
 ## Funktionen
 
 | Funktion | Verhalten |
