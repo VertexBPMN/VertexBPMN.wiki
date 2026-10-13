@@ -63,5 +63,4 @@ zur Einschreibung und verändert nicht die bestehende MFA-Policy.
 - [Lokaler Pilot und Testbefehle](https://github.com/VertexBPMN/VertexBPMN/blob/master/deploy/keycloak/README.md)
 - [Abnahme und verbleibende Grenzen](https://github.com/VertexBPMN/VertexBPMN/blob/master/docs/reviews/2026-10-13_Keycloak-Passkeys_AIA-und-Tenant-Abnahme.md)
 
-Die verlinkte Implementierung liegt im Featurebranch `codex/keycloak-passkeys`;
-die Verfügbarkeit im Hauptbranch setzt den Merge des zugehörigen Pull Requests voraus.
+Die Implementierung wurde mit Pull Request #55 in `master` übernommen.
