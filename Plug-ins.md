@@ -10,7 +10,7 @@ VertexBPMN lässt sich um zusätzliche Integrationen erweitern. Diese Seite ist 
 
 Das Git-Plugin ist eine integrierte, optional aktivierbare Source-Control-Erweiterung. Es wird über `SourceControl` konfiguriert und benötigt keine separat hochzuladende Plugin-DLL. Das allgemeine Assembly-Plug-in-System ist eine eigene Erweiterungsfläche; dessen Aktivierung ersetzt die Git-Konfiguration nicht.
 
-Entwicklungsstand vom 12. Oktober 2026: Der lokale Branch `codex/git-generic-servers` ergänzt profilgebundene HTTPS-Grundfunktionen für eigene Git-Server mit anonymem Lesen beziehungsweise Basic/PAT. Eine veröffentlichte Anbieterfreigabe für Azure DevOps, GitLab oder SSH besteht daraus noch nicht; Details und offene Abnahmen stehen auf der [Git-Plugin-Seite](Git-Plugin).
+Entwicklungsstand vom 13. Oktober 2026: Der Branch `codex/git-generic-servers` erg�nzt profilgebundene HTTPS- und SSH-Grundfunktionen f�r eigene Git-Server, einen getrennten Azure-DevOps-Services-PR-Adapter und den dauerhaften Export best�tigter Schreibbelege ins Audit. SSH umfasst Read, Commit/Push und einen optionalen Passphrasekanal. Echte Anbieter-, SSH-Server-, Linux-, Browser- und Crashabnahmen stehen aus; dies ist keine ver�ffentlichte Supportfreigabe. Details: [Git-Plugin](Git-Plugin).
 
 ## Weitere Erweiterungen dokumentieren
 
