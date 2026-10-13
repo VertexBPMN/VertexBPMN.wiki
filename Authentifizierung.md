@@ -1,5 +1,10 @@
 # Authentifizierung
 
+Studio kann über Keycloak optional Passkeys für die passwortlose Anmeldung nutzen.
+Einrichtung, Registrierung, Kontoverwaltung und Betriebsgrenzen stehen unter
+[Passkeys](Passkeys). Die API verwendet weiterhin ihre bestehenden JWT- und
+Tenantprüfungen.
+
 Außerhalb der Development-Konfiguration erwartet die API eine JWT-Konfiguration. Standardmäßig werden Bearer Tokens verwendet.
 
 ## JWT mit Authority

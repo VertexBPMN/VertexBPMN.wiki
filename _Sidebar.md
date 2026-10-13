@@ -12,6 +12,7 @@
 - [Aspire AppHost](Aspire-AppHost)
 - [Konfiguration](Konfiguration)
 - [Authentifizierung](Authentifizierung)
+- [Passkeys mit Keycloak](Passkeys)
 - [Plug-ins](Plug-ins)
 - [Git-Plugin](Git-Plugin)
 - [KI-Integration](KI-Integration)
