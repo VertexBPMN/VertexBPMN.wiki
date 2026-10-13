@@ -7,7 +7,7 @@ und JWT-Clients; Rollen und Tenant-Zuordnung werden weiterhin geprüft.
 ## Einrichtung
 
 Voraussetzung ist eine funktionierende Studio-OIDC-Konfiguration mit Keycloak.
-Die [Studio-Anleitung](https://github.com/VertexBPMN/VertexBPMN/blob/codex/keycloak-passkeys/docs/runbooks/studio-authentication.md)
+Die [Studio-Anleitung](https://github.com/VertexBPMN/VertexBPMN/blob/master/docs/runbooks/studio-authentication.md)
 beschreibt OIDC, Claims und Sitzungen. Danach können Betreiber diese optionalen
 Einstellungen ergänzen:
 
@@ -60,8 +60,8 @@ vorhandene Passkeys unbrauchbar machen. Passkeys werden bei einem Providerwechse
 nicht automatisch übertragen. Die Funktion verpflichtet nicht alle Benutzer
 zur Einschreibung und verändert nicht die bestehende MFA-Policy.
 
-- [Lokaler Pilot und Testbefehle](https://github.com/VertexBPMN/VertexBPMN/blob/codex/keycloak-passkeys/deploy/keycloak/README.md)
-- [Abnahme und verbleibende Grenzen](https://github.com/VertexBPMN/VertexBPMN/blob/codex/keycloak-passkeys/docs/reviews/2026-10-13_Keycloak-Passkeys_AIA-und-Tenant-Abnahme.md)
+- [Lokaler Pilot und Testbefehle](https://github.com/VertexBPMN/VertexBPMN/blob/master/deploy/keycloak/README.md)
+- [Abnahme und verbleibende Grenzen](https://github.com/VertexBPMN/VertexBPMN/blob/master/docs/reviews/2026-10-13_Keycloak-Passkeys_AIA-und-Tenant-Abnahme.md)
 
 Die verlinkte Implementierung liegt im Featurebranch `codex/keycloak-passkeys`;
 die Verfügbarkeit im Hauptbranch setzt den Merge des zugehörigen Pull Requests voraus.
