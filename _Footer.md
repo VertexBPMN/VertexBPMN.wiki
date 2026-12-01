@@ -1,0 +1,1 @@
+VertexBPMN™ ist eine Marke von Tainosoft UG (haftungsbeschränkt).
