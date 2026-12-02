@@ -39,3 +39,5 @@ VertexBPMN ist eine .NET-Engine für BPMN 2.0, CMMN 1.1 und DMN 1.4.
 Azure ist ein optionales Deployment-Profil, keine Voraussetzung für die lokale Nutzung. Die früheren Azure-Stage-Ressourcen sind gelöscht; derzeit läuft keine VertexBPMN-Umgebung in Azure. Siehe [Azure-Deployment](Azure-Deployment) für Implementierungsumfang und noch offene reale Betriebsabnahmen.
 
 Die Beispiele beziehen sich auf die aktuelle API im Repository. OpenAPI und SDK sollten aus demselben Release stammen.
+
+- [Produktneuigkeiten](Produktneuigkeiten)

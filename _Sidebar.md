@@ -23,3 +23,5 @@
 - [Produktionsbetrieb](Produktionsbetrieb)
 - [Azure-Deployment](Azure-Deployment)
 - [Low-Code-Anwendungsplattform](Low-Code-Anwendungsplattform)
+
+- [Produktneuigkeiten](Produktneuigkeiten)
