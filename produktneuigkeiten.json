@@ -1,5 +1,17 @@
 [
   {
+    "tag": "v2.1.1",
+    "sha": "5ca80e10dcbbd6f62dce52c2acdbe3f777b03eb3",
+    "pr": 82,
+    "changes": [
+      {
+        "kind": "fix",
+        "title": "Register AI models in Studio and add a lead qualification workflow",
+        "description": ""
+      }
+    ]
+  },
+  {
     "tag": "v2.1.0",
     "sha": "9924baf3bc7c4cc0e1d2fe1cf13431005d63d264",
     "pr": 81,

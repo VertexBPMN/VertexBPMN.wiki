@@ -1,5 +1,11 @@
 # Produktneuigkeiten
 
+## [v2.1.1](https://github.com/VertexBPMN/VertexBPMN/releases/tag/v2.1.1)
+
+- **Register AI models in Studio and add a lead qualification workflow**
+
+[Pull Request #82](https://github.com/VertexBPMN/VertexBPMN/pull/82)
+
 ## [v2.1.0](https://github.com/VertexBPMN/VertexBPMN/releases/tag/v2.1.0)
 
 - **Mit dem AI Modeler einen BPMN\-Entwurf erstellen** – Bei aktiviertem KI\-Modul und konfiguriertem Anbieter im Studio den AI Modeler öffnen\. Unter \„Text to BPMN\“ den Prozess beschreiben und mit \„Generate\“ den Entwurf erstellen\. [Anleitung](https://github.com/VertexBPMN/VertexBPMN/blob/9924baf3bc7c4cc0e1d2fe1cf13431005d63d264/docs/runbooks/ai-modeling.md)
