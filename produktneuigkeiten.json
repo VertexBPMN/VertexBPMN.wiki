@@ -1,5 +1,17 @@
 [
   {
+    "tag": "v2.1.2",
+    "sha": "0ff8a44eb27ce7a90070b5ae7b4f328fd835a304",
+    "pr": 83,
+    "changes": [
+      {
+        "kind": "fix",
+        "title": "Fix AI Modeler timeouts on CPU-only Ollama instances",
+        "description": ""
+      }
+    ]
+  },
+  {
     "tag": "v2.1.1",
     "sha": "5ca80e10dcbbd6f62dce52c2acdbe3f777b03eb3",
     "pr": 82,

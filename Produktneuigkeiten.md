@@ -1,5 +1,11 @@
 # Produktneuigkeiten
 
+## [v2.1.2](https://github.com/VertexBPMN/VertexBPMN/releases/tag/v2.1.2)
+
+- **Fix AI Modeler timeouts on CPU\-only Ollama instances**
+
+[Pull Request #83](https://github.com/VertexBPMN/VertexBPMN/pull/83)
+
 ## [v2.1.1](https://github.com/VertexBPMN/VertexBPMN/releases/tag/v2.1.1)
 
 - **Register AI models in Studio and add a lead qualification workflow**
