@@ -1,5 +1,11 @@
 # Produktneuigkeiten
 
+## [v2.1.4](https://github.com/VertexBPMN/VertexBPMN/releases/tag/v2.1.4)
+
+- **Testläufe für Playground\-Beispiele direkt im BPMN\-Editor starten**
+
+[Pull Request #87](https://github.com/VertexBPMN/VertexBPMN/pull/87)
+
 ## [v2.1.3](https://github.com/VertexBPMN/VertexBPMN/releases/tag/v2.1.3)
 
 - **Start BPMN processes at the scheduled timer event**
