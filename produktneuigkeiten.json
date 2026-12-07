@@ -1,5 +1,17 @@
 [
   {
+    "tag": "v2.1.3",
+    "sha": "a050a646d411e49a71f32f4c0d2a5aae2c5a30d5",
+    "pr": 86,
+    "changes": [
+      {
+        "kind": "fix",
+        "title": "Start BPMN processes at the scheduled timer event",
+        "description": ""
+      }
+    ]
+  },
+  {
     "tag": "v2.1.2",
     "sha": "0ff8a44eb27ce7a90070b5ae7b4f328fd835a304",
     "pr": 83,

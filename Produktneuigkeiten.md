@@ -1,5 +1,11 @@
 # Produktneuigkeiten
 
+## [v2.1.3](https://github.com/VertexBPMN/VertexBPMN/releases/tag/v2.1.3)
+
+- **Start BPMN processes at the scheduled timer event**
+
+[Pull Request #86](https://github.com/VertexBPMN/VertexBPMN/pull/86)
+
 ## [v2.1.2](https://github.com/VertexBPMN/VertexBPMN/releases/tag/v2.1.2)
 
 - **Fix AI Modeler timeouts on CPU\-only Ollama instances**
